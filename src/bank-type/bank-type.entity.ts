@@ -1,4 +1,5 @@
-import { Column, Entity, PrimaryGeneratedColumn } from 'typeorm';
+import { Bank } from '../bank/bank.entity';
+import { Column, Entity, OneToMany, PrimaryGeneratedColumn } from 'typeorm';
 
 @Entity()
 export class BankType {
@@ -13,4 +14,7 @@ export class BankType {
 
   @Column()
   isDeleted: boolean;
+
+  @OneToMany(() => Bank, (obj) => obj.bankType)
+  banks: Bank[];
 }

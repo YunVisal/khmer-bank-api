@@ -7,7 +7,7 @@ import {
   DB_PASSWORD_ENV_KEY,
   DB_TYPE,
   DB_USERNAME_ENV_KEY,
-} from 'src/constant';
+} from '../constant';
 
 config({ path: `.env.${process.env.NODE_ENV}` });
 
